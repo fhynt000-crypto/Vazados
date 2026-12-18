@@ -10,27 +10,7 @@
             padding: 0;
             box-sizing: border-box;
         }
-        body
-      <!-- 👁️ CONTADOR DE VISITAS -->
-<div style="text-align: center; font-size: 22px; color: #ffffff; padding: 15px 0; font-family: sans-serif;">
-    👀 <span id="contador">625</span> visitas
-</div>
-
-<script>
-// Pega o número salvo ou começa com 625
-let numeroAtual = localStorage.getItem('meu_contador');
-if(numeroAtual){
-    numeroAtual = Number(numeroAtual) + 1;
-}else{
-    numeroAtual = 625; // Começa com 625
-}
-
-// Salva o novo número
-localStorage.setItem('meu_contador', numeroAtual);
-
-// Mostra na tela com pontinhos bonitinhos
-document.getElementById('contador').innerText = numeroAtual.toLocaleString('pt-BR');
-</script>  {
+        body {
             background: #0d0d0d;
             color: #fff;
             font-family: 'Segoe UI', Arial, sans-serif;
