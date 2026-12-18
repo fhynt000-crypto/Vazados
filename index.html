@@ -6,7 +6,12 @@
     <title>Vazados</title>
     <style>
         * {
-            <!-- 👁️ CONTADOR DE VISITAS -->
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body
+      <!-- 👁️ CONTADOR DE VISITAS -->
 <div style="text-align: center; font-size: 22px; color: #ffffff; padding: 15px 0; font-family: sans-serif;">
     👀 <span id="contador">625</span> visitas
 </div>
@@ -25,12 +30,7 @@ localStorage.setItem('meu_contador', numeroAtual);
 
 // Mostra na tela com pontinhos bonitinhos
 document.getElementById('contador').innerText = numeroAtual.toLocaleString('pt-BR');
-</script>
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
+</script>  {
             background: #0d0d0d;
             color: #fff;
             font-family: 'Segoe UI', Arial, sans-serif;
